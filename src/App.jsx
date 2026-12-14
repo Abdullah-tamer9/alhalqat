@@ -15,7 +15,7 @@ function App() {
   const [students, setStudents] = lcalstorage("students", []);
   const [recitations, setRecitations] = lcalstorage("recitations", []);
   
-  const Tname="Abdullah Tamer";
+  // const Tname="Abdullah Tamer";
 
   const alHalqat=[{id:1,name:"alheqs"},
     {id:2,name:"alrediaan"},
@@ -23,8 +23,8 @@ function App() {
 
   return (
     <>
-     
-    <BrowserRouter  basename="/alhalqat">
+      {/* basename="/alhalqat" */}
+    <BrowserRouter >
     <Routes>
   
       {/* <Route path='/' element={
