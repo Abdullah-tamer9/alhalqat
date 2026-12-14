@@ -33,10 +33,13 @@ export default function AlhalaqatID({ halaqat, students, setStudents }) {
   }
 
   return (
-    <div className="container">
-        <Link to={"/"}>الصفحة الرئيسية ←</Link>
-      <Link to="/alHalqat">← الحلقات</Link>
-      <h4 className="my-3">{halaqa.name}</h4>
+    
+      <div className="container page">
+  <nav className="nav-links">
+    <Link to="/">الصفحة الرئيسية</Link>
+    <Link to="/alHalqat">الحلقات</Link>
+  </nav>
+  <h4 className="page-title">{halaqa.name}</h4>
 
       <StuForm
         key={editingStudent ? editingStudent.id : "new"}

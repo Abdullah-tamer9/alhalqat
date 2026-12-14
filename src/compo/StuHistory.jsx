@@ -25,12 +25,12 @@ export default function StuHistory({ students, recitations, setRecitations }) {
   }
 
   return (
-    <div className="container">
-      <div className="d-flex gap-3">
-        <Link to="/">← اليوم</Link>
-        <Link to={`/alHalqat/${student.halaqaId}`}>← الحلقة</Link>
-      </div>
-      <h4 className="my-3">سجل {student.name}</h4>
+    <div className="container page">
+  <nav className="nav-links">
+    <Link to="/today">اليوم</Link>
+    <Link to={`/alHalqat/${student.halaqaId}`}>الحلقة</Link>
+  </nav>
+  <h4 className="page-title">سجل {student.name}</h4>
 
       <QiraaList
         recitations={log}

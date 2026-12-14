@@ -17,11 +17,12 @@ export default function TodayPage({ teacher, setTeacher, students, recitations, 
   }
 
   return (
-    <div className="container">
-      <Header teacher={teacher} setTeacher={setTeacher} />
-      <Link to="/alHalqat" className="d-inline-block mb-3">الحلقات ←</Link>
-
-      <h5>حفظ اليوم</h5>
+   <div className="container page">
+  <Header teacher={teacher} setTeacher={setTeacher} />
+  <nav className="nav-links">
+    <Link to="/alHalqat">الحلقات</Link>
+  </nav>
+  <h5 className="page-title">حفظ اليوم</h5>
       <QiraaForm students={students} onAdd={add} />
       <QiraaList recitations={todays} students={students} onDelete={remove} />
     </div>

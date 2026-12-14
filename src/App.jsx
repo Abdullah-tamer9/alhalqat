@@ -6,6 +6,7 @@ import lcalstorage from "./hooks/localstorage";
 import AlhalaqatID from './compo/AlhalaqatID';
 import HomePage from './compo/HomePage';
 import StuHistory from './compo/StuHistory';
+import StartPage from './compo/StartPage';
 
 
 function App() {
@@ -41,12 +42,14 @@ function App() {
       ))}
       </>
       }/>  */}
-      <Route path='/' element={<HomePage 
+      <Route path='/' element={
+        <StartPage teacher={teacher}/>}/>
+      <Route path='/today' element={<HomePage 
       teacher={teacher}
-  setTeacher={setTeacher}
-  students={students}
-  recitations={recitations}
-  setRecitations={setRecitations}
+      setTeacher={setTeacher}
+       students={students}
+      recitations={recitations}
+       setRecitations={setRecitations}
       />}/>
       <Route path='/alHalqat' element={<Alhalaqat 
       teacher={teacher}

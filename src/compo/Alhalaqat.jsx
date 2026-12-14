@@ -31,9 +31,12 @@ function Alhalaqat({ teacher, setTeacher, halaqat, setHalaqat }) {
   }
 
   return (
-    <div className="container">
-      <Header teacher={teacher} setTeacher={setTeacher} />
-      <Link to={"/"}>الصفحة الرئيسية</Link>
+    <div className="container page">
+  <Header teacher={teacher} setTeacher={setTeacher} />
+  <nav className="nav-links mb-3">
+    <Link to="/">الصفحة الرئيسية</Link>
+  </nav>
+  <h4 className="page-title">الحلقات</h4>
       <form onSubmit={submit} className="d-flex gap-2 mb-3">
         <input
           className="form-control"
